@@ -242,8 +242,8 @@ Ensure you have Docker and Docker Compose installed.
 
 ```bash
 # 1. Clone the repository
-git clone <url>
-cd churn_platform
+git clone https://github.com/gunasekhar-7/Customer-Churn-Prediction-Retention-Actions.git
+cd Customer-Churn-Prediction-Retention-Actions
 
 # 2. Configure environment (copy example and edit)
 cp .env.example .env
